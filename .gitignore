@@ -1,0 +1,25 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+# Generated agent run data and provider diagnostics
+.agent_work/
+model_health.json
+transcripts/
+transcript*.jsonl
+benchmark_results.jsonl
+*.log
+log.txt
+# Local artifacts
+.DS_Store
+Thumbs.db
